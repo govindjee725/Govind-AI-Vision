@@ -1,0 +1,45 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+.vercel/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+backend/uploads/
+backend/weights/
+
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+*.pem
+*.key
+*.log
+
+# Production secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and build outputs
+node_modules/
+dist/
+.vercel/
+__pycache__/
+.venv/
+
+# AI model files and uploads
+*.pth
+*.pt
+*.onnx
+weights/
+uploads/

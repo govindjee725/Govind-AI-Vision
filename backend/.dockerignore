@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+__pycache__
+*.pyc
+.venv
+venv
+uploads/
+weights/
+tests/
+*.pem
+*.key
